@@ -12,3 +12,4 @@ Die hier verwendete CPU ist nicht kompatibel zu PDP13, aber als Übungsystem gan
 
 - [Assembler Kurs](https://www.youtube.com/watch?v=N1bxRNvaoIs)
 - [Assembler Simulator](https://www.youtube.com/watch?v=N1bxRNvaoIs)
+- [Wie funktioniert der Prozessor](https://www.youtube.com/watch?v=aue3hIQvhzo)

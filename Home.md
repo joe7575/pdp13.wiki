@@ -5,3 +5,10 @@
 - [Assembler Manual](https://github.com/joe7575/pdp13/blob/main/manuals/manual_asm.md)
 - [VM16 Instruction Set](https://github.com/joe7575/vm16/blob/master/doc/introduction.md)
 - [VM16 Opcodes](https://github.com/joe7575/vm16/blob/master/doc/opcodes.md)
+
+# Assembler Grundlagen
+
+Die hier verwendete CPU ist nicht kompatibel zu PDP13, aber als Übungsystem ganz hilfreich.
+
+- [Assembler Kurs](https://www.youtube.com/watch?v=N1bxRNvaoIs)
+- [Assembler Simulator](https://www.youtube.com/watch?v=N1bxRNvaoIs)
